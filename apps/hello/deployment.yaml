@@ -16,7 +16,7 @@ spec:
         app: hello
     spec:
       containers:
-      - image: docker.io/library/nginx:doesnotexist
+      - image: docker.io/library/nginx:stable
         name: nginx
         resources: {}
 status: {}
