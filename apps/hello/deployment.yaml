@@ -16,7 +16,7 @@ spec:
         app: hello
     spec:
       containers:
-      - image: docker.io/library/nginx:stable
+      - image: ghcr.io/sidd905/hello-web:e970c2a6cc466c299150d2033e203bbd034cb874
         name: nginx
         resources: {}
 status: {}
